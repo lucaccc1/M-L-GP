@@ -60,6 +60,11 @@ pages = [
         title="Orchestrator",
         icon=":material/account_tree:",
     ),
+    st.Page(
+        "app_pages/06_info_guide.py",
+        title="Info",
+        icon=":material/info:",
+    ),
 ]
 
 active_page = st.navigation(pages, position="hidden")
@@ -104,6 +109,11 @@ _CHROME_CSS = """
 }
 [class*="st-key-nav_pill_"] {
     padding-bottom: 0.14rem !important;
+}
+.st-key-top_header_shell > :has([class*="st-key-nav_pill_right_"]),
+.st-key-top_header_shell > [data-testid="stVerticalBlock"] > :has([class*="st-key-nav_pill_right_"]),
+[class*="st-key-nav_pill_right_"] {
+    margin-left: auto !important;
 }
 .st-key-top_brand_wrap {
     margin-right: 0.85rem !important;
@@ -191,7 +201,8 @@ with st.container(**_shell_kwargs):
     for idx, page in enumerate(pages):
         is_active = page.title == active_page.title
         state_suffix = "active" if is_active else "idle"
-        with st.container(key=f"nav_pill_{idx}_{state_suffix}", **_item_container_kwargs):
+        pill_prefix = "nav_pill_right" if page.title == "Info" else "nav_pill"
+        with st.container(key=f"{pill_prefix}_{idx}_{state_suffix}", **_item_container_kwargs):
             st.page_link(page, **_page_link_kwargs)
 
 ensure_local_artifacts_bootstrapped(config)
