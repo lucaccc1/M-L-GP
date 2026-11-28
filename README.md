@@ -1,4 +1,4 @@
-# 🏍️ M-L-GP — MotoGP Race Predictor & Monte Carlo Simulator
+# 🏍️ M-L-GP - MotoGP Weekend Predictor
 
 A hybrid Machine Learning and Monte Carlo simulation pipeline for predicting MotoGP Sprint (`SPR`) and Grand Prix (`RAC`) race outcomes. The system automatically ingests live session results across a race weekend, adapts predictions dynamically to the current weekend phase (`PRE_QUALIFYING`, `POST_QUALIFYING`, `POST_SPRINT`), and combines gradient-boosted tabular models with a 10,000-iteration stochastic race simulator to output calibrated win, podium, and top-10 probabilities.
 
