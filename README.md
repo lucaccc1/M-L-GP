@@ -36,7 +36,7 @@ Evaluated chronologically using the dynamic temporal split (**2025 as Validation
 | **Residual Std Dev ($\sigma_{\text{res}}$)** | `3.43` | **`3.01`** | Validation $\sigma_{\text{res}}$ is used as latent noise scale in Monte Carlo sampling |
 | **Avg. Podiums Guessed** | `1.86 / 3` | **`1.62 / 3`** | High precision in a high-variance motorsport domain |
 | **DNF ROC-AUC** | `0.565` | **`0.572`** | Captures systematic risk while respecting crash stochasticity |
-| **DNF Brier Score** | — | **`0.150`** | Strong probability calibration under heavy L2 regularization |
+| **DNF Brier Score** | - | **`0.150`** | Strong probability calibration under heavy L2 regularization |
 | **Monte Carlo Simulations** | `10,000` | `10,000` | `std_dev_multiplier = 1.0` |
 
 Model page preview:
